@@ -16,7 +16,7 @@ This map shows where the ranges of Carolina Chickadee (*Poecile carolinensis*, C
 
 The script downloads both data sets on its first run. The eBird files are fetched with `ebirdst_download_status()` for the species codes `carchi` and `bkcchi`. They are stored in the `ebirdst` data folder (`ebirdst_data_dir()`). The Census counties are saved to `data/`.
 
-eBird relative abundance is a model prediction: the expected count of a species on a standardized eBird checklist. It is not a census. For how the models are built, see the [eBird Status & Trends documentation](https://science.ebird.org/en/status-and-trends).
+eBird relative abundance is a model prediction: the expected count of a species on a standardized eBird checklist. It is not a census. For how the models are built, see the [eBird Status & Trends Project website](https://ebird.org/science/status-and-trends).
 
 ### eBird access key
 
@@ -140,11 +140,15 @@ The script uses whichever eBird version year your installed `ebirdst` provides. 
 
 The code in this repository (`make_chickadee_overlap.R`) is released under the [MIT License](LICENSE). The license covers the code only.
 
-- **eBird Status & Trends data** are not included here. They are subject to the [eBird Status & Trends data use terms](https://science.ebird.org/en/status-and-trends/download-data), which each user accepts when requesting an access key. Anything derived from them, including `chickadee_range_overlap_mo.png` and the files the script writes to `output/`, remains under those terms: non-commercial use, with the citation below.
+- **eBird Status & Trends data** are not included here. They are subject to the [Terms of Use for eBird Status and Trends Products](https://science.ebird.org/status-and-trends/products-access-terms-of-use), which each user accepts when requesting an access key. The MIT license does not extend to them or to anything derived from them, including `chickadee_range_overlap_mo.png` and the files the script writes to `output/`. Commercial use requires prior written permission from the Cornell Lab of Ornithology.
 - **US Census county boundaries** are a US government work and are in the public domain.
 - **Basemap** in the figure: © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
 
 ## Citation
+
+This material uses data from the eBird Status and Trends Project at the Cornell Lab of Ornithology, eBird.org. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Cornell Lab of Ornithology.
+
+eBird Status and Trends Project website: <https://ebird.org/science/status-and-trends>
 
 eBird data: Fink, D., T. Auer, A. Johnston, M. Strimas-Mackey, S. Ligocki, O. Robinson, W. Hochachka, L. Jaromczyk, C. Crowley, K. Dunham, A. Stillman, C. Davis, M. Stokowski, P. Sharma, V. Pantoja, D. Burgin, P. Crowe, M. Bell, S. Ray, I. Davies, V. Ruiz-Gutierrez, C. Wood, A. Rodewald. 2024. eBird Status and Trends, Data Version: 2023; Released: 2025. Cornell Lab of Ornithology, Ithaca, New York. <https://doi.org/10.2173/WZTW8903>
 
