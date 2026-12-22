@@ -1,10 +1,6 @@
 # Carolina × Black-capped Chickadee range overlap, Missouri
 
-This map shows where the ranges of Carolina Chickadee (*Poecile carolinensis*, CACH) and Black-capped Chickadee (*P. atricapillus*, BCCH) meet in Missouri. It is built from eBird Status & Trends model output (version year 2023).
-
-![](chickadee_range_overlap_mo.png)
-
-*Shading: proportion of predicted chickadees that are Carolina. Blue = Black-capped, red = Carolina. Hatching = overlap of the eBird 9 km ranges. Black line with white halo = smoothed 50% line. County outlines: US Census 2017. Basemap © OpenStreetMap contributors.*
+This project maps where the ranges of Carolina Chickadee (*Poecile carolinensis*, CACH) and Black-capped Chickadee (*P. atricapillus*, BCCH) meet in Missouri. It is built from eBird Status & Trends model output (version year 2023).
 
 ## Data sources
 
@@ -59,7 +55,6 @@ Do not put the key in the script or commit it to git.
 
 **Software:**
 - R 4.6, terra 1.9.46, ebirdst 4.2023.0.
-- Figure styled and rendered in QGIS, in NAD83 / Conus Albers (EPSG:5070).
 
 ## Results
 
@@ -114,7 +109,6 @@ In central Missouri the line runs just south of the Missouri River, through the 
 | File | Contents |
 |---|---|
 | `make_chickadee_overlap.R` | downloads the input data and builds everything in `output/` |
-| `chickadee_range_overlap_mo.png` | the figure above |
 | `data/` | Census county shapefile (downloaded; not in git) |
 | `output/carchi_abundance_mo.tif`, `output/bkcchi_abundance_mo.tif` | year-round relative abundance, 3 km |
 | `output/carchi_proportion_mo.tif` | CACH ÷ (CACH + BCCH) |
@@ -140,9 +134,8 @@ The script uses whichever eBird version year your installed `ebirdst` provides. 
 
 The code in this repository (`make_chickadee_overlap.R`) is released under the [MIT License](LICENSE). The license covers the code only.
 
-- **eBird Status & Trends data** are not included here. They are subject to the [Terms of Use for eBird Status and Trends Products](https://science.ebird.org/status-and-trends/products-access-terms-of-use), which each user accepts when requesting an access key. The MIT license does not extend to them or to anything derived from them, including `chickadee_range_overlap_mo.png` and the files the script writes to `output/`. Commercial use requires prior written permission from the Cornell Lab of Ornithology.
+- **eBird Status & Trends data** are not included here. They are subject to the [Terms of Use for eBird Status and Trends Products](https://science.ebird.org/status-and-trends/products-access-terms-of-use), which each user accepts when requesting an access key. The MIT license does not extend to them or to anything derived from them, including the files the script writes to `output/`. Commercial use requires prior written permission from the Cornell Lab of Ornithology.
 - **US Census county boundaries** are a US government work and are in the public domain.
-- **Basemap** in the figure: © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
 
 ## Citation
 
