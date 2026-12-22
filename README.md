@@ -136,6 +136,14 @@ The script uses whichever eBird version year your installed `ebirdst` provides. 
 
 **Viewing the outputs in QGIS:** QGIS adopts the first layer's CRS. For eBird data that is Equal Earth centred on Greenwich, which badly skews the US. Set the project CRS to EPSG:5070.
 
+## License and data terms
+
+The code in this repository (`make_chickadee_overlap.R`) is released under the [MIT License](LICENSE). The license covers the code only.
+
+- **eBird Status & Trends data** are not included here. They are subject to the [eBird Status & Trends data use terms](https://science.ebird.org/en/status-and-trends/download-data), which each user accepts when requesting an access key. Anything derived from them, including `chickadee_range_overlap_mo.png` and the files the script writes to `output/`, remains under those terms: non-commercial use, with the citation below.
+- **US Census county boundaries** are a US government work and are in the public domain.
+- **Basemap** in the figure: © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
+
 ## Citation
 
 eBird data: Fink, D., T. Auer, A. Johnston, M. Strimas-Mackey, S. Ligocki, O. Robinson, W. Hochachka, L. Jaromczyk, C. Crowley, K. Dunham, A. Stillman, C. Davis, M. Stokowski, P. Sharma, V. Pantoja, D. Burgin, P. Crowe, M. Bell, S. Ray, I. Davies, V. Ruiz-Gutierrez, C. Wood, A. Rodewald. 2024. eBird Status and Trends, Data Version: 2023; Released: 2025. Cornell Lab of Ornithology, Ithaca, New York. <https://doi.org/10.2173/WZTW8903>
